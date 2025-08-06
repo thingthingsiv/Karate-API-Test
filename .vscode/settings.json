@@ -1,0 +1,11 @@
+{
+    "java.test.config": [
+        {
+            "name": "karate",
+            "workingDirectory": "${workspaceFolder}",
+            "args": [],
+            "vmargs": ["-Dfile.encoding=UTF-8"]
+        }
+    ],
+    "java.test.defaultConfig": "karate"
+}
